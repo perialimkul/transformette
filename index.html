@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transformette</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .animated-gradient {
+      background: linear-gradient(270deg, #fbcfe8, #bfdbfe, #e9d5ff);
+      background-size: 600% 600%;
+      animation: gradientMove 10s ease infinite;
+    }
+
+    .hover-glow:hover {
+      transform: scale(1.05);
+      text-shadow: 0 0 10px rgba(255, 182, 193, 0.9), 0 0 20px rgba(173, 216, 230, 0.9);
+      transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-10px) scale(1.03);
+      transition: all 0.3s ease;
+    }
+
+    .float {
+      animation: floaty 4s ease-in-out infinite;
+    }
+
+    @keyframes floaty {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+    }
+  </style>
+</head>
+<body class="animated-gradient text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center p-6">
+    <h1 class="text-2xl font-bold hover-glow">Transformette ✧</h1>
+    <div class="space-x-6">
+      <a href="#" class="hover-glow">Home</a>
+      <a href="#" class="hover-glow">Collections</a>
+      <a href="#" class="hover-glow">Custom Design</a>
+      <a href="#" class="hover-glow">About</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Characters -->
+  <section class="flex flex-col md:flex-row items-center justify-center gap-10 py-20 px-6">
+    <img src="https://files.catbox.moe/6rcep2.png" class="w-64 md:w-80 float drop-shadow-xl">
+
+    <div class="text-center max-w-xl">
+      <h2 class="text-5xl font-extrabold mb-6 hover-glow">Dress Like the Main Character</h2>
+      <p class="text-xl mb-8 hover-glow">"Dress like the main character in a story only you can write!"</p>
+      <button class="bg-pink-300 hover:bg-blue-300 text-white px-6 py-3 rounded-full shadow-lg hover-glow transition-all">Start Your Transformation</button>
+    </div>
+
+    <img src="https://files.catbox.moe/9l0ase.png" class="w-64 md:w-80 float drop-shadow-xl">
+  </section>
+
+  <!-- Aesthetic Categories -->
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-8 px-10 py-16">
+    <div class="bg-white/70 backdrop-blur-md rounded-2xl shadow-lg p-6 card-hover">
+      <h3 class="text-xl font-bold mb-2 hover-glow">Pastel Magic</h3>
+      <p>Blush pink, baby blue, lavender, and glitter accents.</p>
+    </div>
+    <div class="bg-white/70 backdrop-blur-md rounded-2xl shadow-lg p-6 card-hover">
+      <h3 class="text-xl font-bold mb-2 hover-glow">Dark Elegance</h3>
+      <p>Midnight blue, deep plum, rose gold, and soft pink highlights.</p>
+    </div>
+    <div class="bg-white/70 backdrop-blur-md rounded-2xl shadow-lg p-6 card-hover">
+      <h3 class="text-xl font-bold mb-2 hover-glow">Cosplay Dream</h3>
+      <p>Lolita, Gothic, Magical Girl, Decora-inspired outfits.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10 hover-glow">Signature Characters ✧</h2>
+    <div class="flex flex-col md:flex-row justify-center gap-10">
+      <img src="https://files.catbox.moe/6rcep2.png" class="w-72 rounded-2xl shadow-xl card-hover">
+      <img src="https://files.catbox.moe/9l0ase.png" class="w-72 rounded-2xl shadow-xl card-hover">
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="bg-white/80 backdrop-blur-md py-16 px-10">
+    <h2 class="text-3xl font-bold text-center mb-10 hover-glow">Why Choose Transformette?</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="hover-glow">
+        <h4 class="font-semibold">Custom Fit</h4>
+        <p>Every outfit is tailored to you.</p>
+      </div>
+      <div class="hover-glow">
+        <h4 class="font-semibold">Premium Quality</h4>
+        <p>No fast fashion — only carefully crafted designs.</p>
+      </div>
+      <div class="hover-glow">
+        <h4 class="font-semibold">Creative Support</h4>
+        <p>We help bring your dream outfit to life.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="text-center py-20">
+    <h2 class="text-4xl font-bold mb-6 hover-glow">Start Your Dream Outfit Today ✧</h2>
+    <button class="bg-blue-300 hover:bg-pink-300 text-white px-8 py-4 rounded-full shadow-lg hover-glow transition-all">Design My Outfit</button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-6 text-sm hover-glow">
+    © 2026 Transformette — Transform Your Style ✧
+  </footer>
+
+</body>
+</html>
